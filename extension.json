@@ -3,7 +3,7 @@
 	"namemsg": "isekai-blue-link-patch-name",
 	"author": "Hyperzlib",
 	"version": "1.0.0",
-	"url": "https://www.isekai.cn",
+	"url": "https://github.com/hyperzlib/mediawiki-extension-IsekaiBlueLinkPatch",
 	"descriptionmsg": "isekai-blue-link-patch-desc",
 	"license-name": "MIT",
 	"type": "other",
