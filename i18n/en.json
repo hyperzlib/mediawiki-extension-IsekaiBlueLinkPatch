@@ -1,0 +1,7 @@
+{
+    "isekai-blue-link-patch-name": "Isekai Blue Link Patch",
+    "isekai-blue-link-patch-desc": "Modify MediaWiki's red link rules to show blue links for registered users and non-empty categories.",
+
+    "noarticletext-user-registered": "(User has not written a personal introduction)",
+    "noarticletext-category-nonempty": "(Category introduction not written)"
+}

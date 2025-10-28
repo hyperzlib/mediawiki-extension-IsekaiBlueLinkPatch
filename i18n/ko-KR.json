@@ -1,0 +1,7 @@
+{
+    "isekai-blue-link-patch-name": "Isekai Blue Link Patch",
+    "isekai-blue-link-patch-desc": "등록된 사용자 및 비어 있지 않은 카테고리에 대해 파란색 링크를 표시하도록 MediaWiki의 빨간색 링크 규칙을 수정합니다.",
+
+    "noarticletext-user-registered": "(사용자가 개인 소개를 작성하지 않았습니다)",
+    "noarticletext-category-nonempty": "(카테고리 소개가 작성되지 않았습니다)"
+}

@@ -1,0 +1,42 @@
+{
+	"name": "IsekaiBlueLinkPatch",
+	"namemsg": "isekai-blue-link-patch-name",
+	"author": "Hyperzlib",
+	"version": "1.0.0",
+	"url": "https://www.isekai.cn",
+	"descriptionmsg": "isekai-blue-link-patch-desc",
+	"license-name": "MIT",
+	"type": "other",
+	"MessagesDirs": {
+		"IsekaiBlueLinkPatch": [
+			"i18n"
+		]
+	},
+	"AutoloadNamespaces": {
+		"Isekai\\BlueLinkPatch\\": "includes/"
+	},
+	"Hooks": {
+		"TitleIsAlwaysKnown": "main",
+		"BeforeDisplayNoArticleText": "main"
+	},
+	"HookHandlers": {
+		"main": {
+			"class": "Isekai\\BlueLinkPatch\\Hooks",
+			"services": [
+				"MainConfig",
+				"UserFactory"
+			]
+		}
+	},
+	"config": {
+		"IsekaiBlueLinkPatchOnUser": {
+			"value": true,
+			"description": "Show blue links on registered users"
+		},
+		"IsekaiBlueLinkPatchOnCategory": {
+			"value": true,
+			"description": "Show blue links on non-empty categories"
+		}
+	},
+	"manifest_version": 2
+}

@@ -1,0 +1,7 @@
+{
+    "isekai-blue-link-patch-name": "异世界百科 蓝链补丁",
+    "isekai-blue-link-patch-desc": "修改 MediaWiki 的红链规则，使得注册用户和非空分类的页面显示为蓝链。",
+
+    "noarticletext-user-registered": "（用户未编写个人简介）",
+    "noarticletext-category-nonempty": "（未编写分类简介）"
+}
